@@ -1,0 +1,15 @@
+---
+import { Image } from 'astro:assets';
+import perfil from '../assets/perfil.png';
+---
+<header class="mb-3 flex flex-col items-center text-center">
+  <Image src={perfil} alt="Foto de Juan Pablo Rodríguez" width={256} height={256} loading="eager"
+    class="size-32 rounded-full object-cover ring-2 ring-blue-500/70 ring-offset-4 ring-offset-[#050507] shadow-[0_0_45px_rgba(0,112,243,0.45)]" />
+  <h1 class="mt-6 text-[1.75rem] font-extrabold tracking-tight">Juan Pablo Rodríguez</h1>
+  <p class="mt-2 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-zinc-300">
+    <span class="size-2 rounded-full bg-blue-500 shadow-[0_0_8px_#3b82f6]"></span>Desarrollador Web
+  </p>
+  <p class="mt-4 max-w-[36ch] text-sm leading-relaxed text-zinc-400">
+    Desarrollo web especializado en el sector turístico. Ayudo a alojamientos, cabañas y complejos a conseguir más reservas directas y presencia profesional en internet.
+  </p>
+</header>
