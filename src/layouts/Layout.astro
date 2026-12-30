@@ -1,5 +1,11 @@
 ---
+import Font from 'astro/components/Font.astro';
 import '../styles/global.css';
+
+const ogImage = '/og-perfil.png'
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const ogImageURL = new URL(ogImage, Astro.site);
+
 const title = 'Juan Pablo Rodríguez | Desarrollo web para alojamientos';
 const description = 'Sitios web para alojamientos, cabañas y complejos: más reservas directas y presencia profesional en internet.';
 ---
@@ -9,10 +15,25 @@ const description = 'Sitios web para alojamientos, cabañas y complejos: más re
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#050507" />
+    <link rel="canonical" href={canonicalURL} />
     <title>{title}</title>
     <meta name="description" content={description} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:locale" content="es_UY" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
+    <meta property="og:site_name" content="Juan Pablo Rodríguez | Desarrollo web" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImageURL} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content=" Desarrollo web - Canelones, Uruguay"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
